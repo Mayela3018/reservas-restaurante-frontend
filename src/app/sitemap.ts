@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://tu-dominio-vercel.vercel.app";
+const BASE_URL = "https://reservas-restaurante-frontend-liard.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

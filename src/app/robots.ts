@@ -9,6 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin", "/admin/*", "/api/*"],
       },
     ],
-    sitemap: "https://tu-dominio-vercel.vercel.app/sitemap.xml",
+
+    sitemap: "https://reservas-restaurante-frontend-liard.vercel.app/sitemap.xml",
   };
 }

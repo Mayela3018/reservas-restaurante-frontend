@@ -17,7 +17,7 @@ const nunito = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tu-dominio-vercel.vercel.app"),
+  metadataBase: new URL("https://reservas-restaurante-frontend-liard.vercel.app"),
   title: {
     default: "Sabor Criollo | Reservas de Restaurante",
     template: "%s | Sabor Criollo",
